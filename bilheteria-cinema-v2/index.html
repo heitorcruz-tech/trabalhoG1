@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineBox — Bilheteria Interativa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">
+      <span class="logo-mark">C</span>
+      <span>
+        <b>CineBox</b>
+        <small>Bilheteria Digital</small>
+      </span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#filmes">Filmes</a>
+      <a href="#painel">Laboratório CSS</a>
+    </nav>
+
+    <button class="cart-button" id="openCartBtn" aria-label="Abrir carrinho">
+      <span class="cart-icon">🛒</span>
+      <span>Carrinho</span>
+      <span class="cart-badge" id="cartBadge">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="kicker">🎬 BILHETERIA INTERATIVA</span>
+        <h1>Escolha seu filme.<br><em>Monte seu ingresso.</em></h1>
+        <p>
+          Uma experiência para demonstrar <strong>Flexbox</strong> e <strong>CSS Grid</strong>
+          com alterações de layout em tempo real.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-cta" href="#filmes">Ver filmes</a>
+          <button class="secondary-cta" id="heroCartBtn">Abrir carrinho →</button>
+        </div>
+      </div>
+
+      <div class="hero-ticket">
+        <div class="ticket-top">
+          <span>CINEMA</span>
+          <span>ONLINE</span>
+        </div>
+        <div class="ticket-body">
+          <span class="ticket-film">SEU FILME</span>
+          <strong>INGRESSO</strong>
+          <span>Reserve agora e garanta seu lugar.</span>
+        </div>
+        <div class="ticket-barcode">▌▌ ▌▌▌ ▌ ▌▌ ▌▌▌</div>
+      </div>
+    </section>
+
+    <section class="content-section" id="filmes">
+      <div class="section-top">
+        <div>
+          <span class="kicker">EM CARTAZ</span>
+          <h2>Filmes disponíveis</h2>
+        </div>
+        <span class="results" id="resultsText">6 filmes</span>
+      </div>
+
+      <div class="movie-list" id="movieList">
+        <article class="movie-card" data-id="1" data-title="No Limite" data-price="28">
+          <div class="poster poster-1">
+            <span class="rating">★ 8.9</span>
+            <span class="poster-title">NO<br>LIMITE</span>
+            <span class="poster-tag">AÇÃO</span>
+          </div>
+          <div class="movie-content">
+            <div class="movie-title-line">
+              <div>
+                <h3>No Limite</h3>
+                <p>Ação • 2h 08min</p>
+              </div>
+              <strong>R$ 28</strong>
+            </div>
+            <div class="movie-footer">
+              <span class="age">12</span>
+              <button class="buy-btn" data-movie="No Limite" data-price="28">Comprar ingresso</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-id="2" data-title="Além do Tempo" data-price="32">
+          <div class="poster poster-2">
+            <span class="rating">★ 9.1</span>
+            <span class="poster-title">ALÉM<br>DO TEMPO</span>
+            <span class="poster-tag">FICÇÃO</span>
+          </div>
+          <div class="movie-content">
+            <div class="movie-title-line">
+              <div>
+                <h3>Além do Tempo</h3>
+                <p>Ficção • 2h 21min</p>
+              </div>
+              <strong>R$ 32</strong>
+            </div>
+            <div class="movie-footer">
+              <span class="age">10</span>
+              <button class="buy-btn" data-movie="Além do Tempo" data-price="32">Comprar ingresso</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-id="3" data-title="Cidade Sombria" data-price="25">
+          <div class="poster poster-3">
+            <span class="rating">★ 8.5</span>
+            <span class="poster-title">CIDADE<br>SOMBRIA</span>
+            <span class="poster-tag">SUSPENSE</span>
+          </div>
+          <div class="movie-content">
+            <div class="movie-title-line">
+              <div>
+                <h3>Cidade Sombria</h3>
+                <p>Suspense • 1h 54min</p>
+              </div>
+              <strong>R$ 25</strong>
+            </div>
+            <div class="movie-footer">
+              <span class="age">16</span>
+              <button class="buy-btn" data-movie="Cidade Sombria" data-price="25">Comprar ingresso</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-id="4" data-title="Última Chance" data-price="27">
+          <div class="poster poster-4">
+            <span class="rating">★ 8.7</span>
+            <span class="poster-title">ÚLTIMA<br>CHANCE</span>
+            <span class="poster-tag">DRAMA</span>
+          </div>
+          <div class="movie-content">
+            <div class="movie-title-line">
+              <div>
+                <h3>Última Chance</h3>
+                <p>Drama • 2h 02min</p>
+              </div>
+              <strong>R$ 27</strong>
+            </div>
+            <div class="movie-footer">
+              <span class="age">12</span>
+              <button class="buy-btn" data-movie="Última Chance" data-price="27">Comprar ingresso</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-id="5" data-title="Missão Estelar" data-price="30">
+          <div class="poster poster-5">
+            <span class="rating">★ 8.3</span>
+            <span class="poster-title">MISSÃO<br>ESTELAR</span>
+            <span class="poster-tag">AVENTURA</span>
+          </div>
+          <div class="movie-content">
+            <div class="movie-title-line">
+              <div>
+                <h3>Missão Estelar</h3>
+                <p>Aventura • 2h 14min</p>
+              </div>
+              <strong>R$ 30</strong>
+            </div>
+            <div class="movie-footer">
+              <span class="age">L</span>
+              <button class="buy-btn" data-movie="Missão Estelar" data-price="30">Comprar ingresso</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-id="6" data-title="Risos à Vista" data-price="23">
+          <div class="poster poster-6">
+            <span class="rating">★ 9.0</span>
+            <span class="poster-title">RISOS<br>À VISTA</span>
+            <span class="poster-tag">COMÉDIA</span>
+          </div>
+          <div class="movie-content">
+            <div class="movie-title-line">
+              <div>
+                <h3>Risos à Vista</h3>
+                <p>Comédia • 1h 47min</p>
+              </div>
+              <strong>R$ 23</strong>
+            </div>
+            <div class="movie-footer">
+              <span class="age">12</span>
+              <button class="buy-btn" data-movie="Risos à Vista" data-price="23">Comprar ingresso</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="lab-section" id="painel">
+      <div class="lab-intro">
+        <span class="kicker">LABORATÓRIO DE LAYOUT</span>
+        <h2>Flexbox × Grid</h2>
+        <p>
+          Agora você pode alterar as propriedades e observar o layout da bilheteria
+          mudando <strong>na mesma hora</strong>.
+        </p>
+      </div>
+
+      <div class="lab-grid">
+        <div class="live-preview">
+          <div class="preview-head">
+            <div>
+              <span>PREVIEW</span>
+              <strong>Área controlada pelo CSS</strong>
+            </div>
+            <span class="live-pill">● LIVE</span>
+          </div>
+
+          <div class="preview-toolbar">
+            <button class="mini-toggle active" data-preview-mode="grid">Grid</button>
+            <button class="mini-toggle" data-preview-mode="flex">Flexbox</button>
+          </div>
+
+          <div class="preview-layout" id="previewLayout">
+            <div>🎬</div>
+            <div>🎟️</div>
+            <div>🍿</div>
+            <div>🎬</div>
+            <div>🎟️</div>
+            <div>🍿</div>
+          </div>
+        </div>
+
+        <aside class="css-panel">
+          <div class="panel-header">
+            <div>
+              <span class="kicker">PAINEL CSS</span>
+              <h3>Controles</h3>
+            </div>
+            <button id="resetCssBtn" class="reset-btn">↺ Resetar</button>
+          </div>
+
+          <div class="mode-card">
+            <span>Display</span>
+            <div class="mode-switch">
+              <button class="layout-choice active" data-layout="grid">Grid</button>
+              <button class="layout-choice" data-layout="flex">Flexbox</button>
+            </div>
+          </div>
+
+          <div class="control">
+            <label for="columnsRange">
+              <span>Colunas</span>
+              <b id="columnsValue">3</b>
+            </label>
+            <input id="columnsRange" type="range" min="1" max="4" value="3">
+            <small>grid-template-columns / largura dos itens</small>
+          </div>
+
+          <div class="control">
+            <label for="gapRange">
+              <span>Gap</span>
+              <b id="gapValue">16px</b>
+            </label>
+            <input id="gapRange" type="range" min="4" max="40" value="16">
+            <small>gap: espaçamento entre os elementos</small>
+          </div>
+
+          <div class="control two-control">
+            <div>
+              <label for="justifySelect"><span>justify-content</span></label>
+              <select id="justifySelect">
+                <option value="start">start</option>
+                <option value="center" selected>center</option>
+                <option value="end">end</option>
+                <option value="space-between">space-between</option>
+                <option value="space-around">space-around</option>
+                <option value="space-evenly">space-evenly</option>
+              </select>
+            </div>
+            <div>
+              <label for="alignSelect"><span>align-items</span></label>
+              <select id="alignSelect">
+                <option value="stretch" selected>stretch</option>
+                <option value="start">start</option>
+                <option value="center">center</option>
+                <option value="end">end</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="control">
+            <label for="directionSelect">
+              <span>flex-direction</span>
+              <b id="directionValue">row</b>
+            </label>
+            <select id="directionSelect">
+              <option value="row" selected>row</option>
+              <option value="column">column</option>
+            </select>
+            <small>Esta propriedade fica mais evidente no Flexbox.</small>
+          </div>
+
+          <div class="code-window">
+            <div class="code-head">
+              <span>CSS gerado</span>
+              <button id="copyCssBtn">Copiar</button>
+            </div>
+            <pre id="cssCode"></pre>
+          </div>
+
+          <div class="lesson-box">
+            <strong id="lessonTitle">CSS Grid</strong>
+            <p id="lessonText">
+              Grid trabalha em duas dimensões: linhas e colunas. Altere as colunas para observar a grade.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras">
+    <div class="cart-head">
+      <div>
+        <span class="kicker">SEU PEDIDO</span>
+        <h2>Carrinho</h2>
+      </div>
+      <button class="close-cart" id="closeCartBtn">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <div class="empty-cart">
+        <div>🛒</div>
+        <strong>Seu carrinho está vazio</strong>
+        <p>Escolha um filme e clique em <b>Comprar ingresso</b>.</p>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total-line">
+        <span>Total</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">Finalizar compra</button>
+      <button class="clear-cart-btn" id="clearCartBtn">Limpar carrinho</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
